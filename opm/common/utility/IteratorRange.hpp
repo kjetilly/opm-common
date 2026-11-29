@@ -23,7 +23,7 @@
 #include <iterator>
 #include <type_traits>
 
-#if HAVE_OPM_COMMON || GPUISTL_STANDALONE
+#if defined(HAVE_OPM_COMMON) && HAVE_OPM_COMMON
 #include <opm/common/utility/gpuDecorators.hpp>
 #else
 #define OPM_HOST_DEVICE
